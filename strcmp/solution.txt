@@ -1,1 +1,6 @@
 the compiler version gcc13 optimizes 2.c strcmp to not be called and hardcodes -1
+this can be disabled by using flag -fno-builtin-strcmp
+
+gcc15 version also optimizes the 1.c one at default,
+but for gcc13 it can be optimized to output -1 (instead of regular -4)
+by using -O1 or higher optimization flag
