@@ -1,0 +1,1 @@
+the compiler version gcc13 optimizes 2.c strcmp to not be called and hardcodes -1
